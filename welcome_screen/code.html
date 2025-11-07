@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Poster Portfolio Onboarding</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700;800&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#135bec",
+            "background-light": "#f6f6f8",
+            "background-dark": "#101622",
+          },
+          fontFamily: {
+            "display": ["Plus Jakarta Sans", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden font-display">
+<div class="flex-grow flex flex-col">
+<!-- Header with Logo -->
+<header class="flex h-16 items-center justify-start px-6 pt-4">
+<svg class="h-8 w-8 text-white" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M9 4.5v15m6-15v15m-10.5-6H19.5" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</header>
+<!-- Spacer -->
+<div class="flex-grow"></div>
+<!-- Main Content -->
+<main class="flex flex-col items-center justify-end px-4 text-center">
+<!-- Hero Image -->
+<div class="@container w-full">
+<div class="@[480px]:px-4 @[480px]:py-3">
+<div class="w-full bg-center bg-no-repeat bg-cover flex flex-col justify-end overflow-hidden bg-[#111722] @[480px]:rounded-lg min-h-80" data-alt="Abstract vibrant geometric poster design" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCzUmqFNIjAd4Xrs28pCO3h1xvBxppxn2NUTGm968qdInMpyhp6uDLX8uzdMDibZK2Gs4318TuvS11IZZBI-heExn67Laqtiam7YF_-j3ZfnsqQNloU8Wi0UyXFnE-AZs4Q8kBF6kpCAXMbqs43Pty6nkFbF2jjXWlgQdzk2DFv2R0nKz0YtPgy5oGZBiDLlIuYvMZ3Tw1lgsSNMFq6XSP6eBZxDamgvbsr_1Wx11UoU7BivdWIkaRGPlYI9YNXGoW8Ul3wRszVKtI");'></div>
+</div>
+</div>
+<!-- Headline -->
+<h1 class="text-white tracking-light text-[32px] font-bold leading-tight px-4 text-center pb-3 pt-6">Your Portfolio, Reimagined.</h1>
+<!-- Body Text -->
+<p class="text-slate-300 dark:text-slate-400 text-base font-normal leading-normal pb-3 pt-1 px-4 text-center">The ultimate platform to build, share, and discover stunning poster designs.</p>
+<!-- Page Indicators -->
+<div class="flex w-full flex-row items-center justify-center gap-3 py-5">
+<div class="h-2 w-2 rounded-full bg-primary"></div>
+<div class="h-2 w-2 rounded-full bg-primary/30"></div>
+<div class="h-2 w-2 rounded-full bg-primary/30"></div>
+</div>
+</main>
+</div>
+<!-- Footer Actions -->
+<footer class="flex flex-col gap-2 pb-8 pt-4 px-4">
+<!-- Single Button CTA -->
+<div class="flex py-3">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 px-5 flex-1 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Get Started</span>
+</button>
+</div>
+<!-- Secondary Action Link -->
+<div class="flex w-full justify-center">
+<p class="text-slate-400 dark:text-slate-500 text-sm font-medium">Already have an account? <a class="font-bold text-white hover:text-slate-200" href="#">Log In</a></p>
+</div>
+</footer>
+</div>
+</body></html>

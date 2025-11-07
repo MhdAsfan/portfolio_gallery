@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Poster Detail</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f8f8f8",
+                        "background-dark": "#1a1a1a",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark">
+<div class="relative flex min-h-screen w-full flex-col font-display dark group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<div class="sticky top-0 z-10 flex items-center justify-between bg-background-light/80 p-4 pb-2 backdrop-blur-sm dark:bg-background-dark/80">
+<button class="flex h-12 w-12 items-center justify-start text-stone-800 dark:text-stone-200">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</button>
+<div class="flex h-12 w-12 items-center justify-end">
+<button class="flex h-12 w-12 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-transparent text-stone-800 dark:text-stone-200">
+<span class="material-symbols-outlined text-2xl">ios_share</span>
+</button>
+</div>
+</div>
+<!-- Header Image -->
+<div class="@container">
+<div class="px-4 py-3">
+<div class="flex min-h-96 w-full flex-col justify-end overflow-hidden rounded-xl bg-cover bg-center bg-no-repeat" data-alt="Abstract poster with geometric shapes and a vibrant color gradient from blue to purple." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA_WIxSlXDfiW_CNHbUp5SbstkXaSbP-i54YaQeYbdPtV9hAwC4vdpc34zBachvh8T2kV9uhu6VeFY3qAsg568LjFm-22fV32syGQigABMSo3JywZNvfi9nKPedusTKOO9CSLMIrfx78i1by0RN6BR6JUP8Qn5hlaJi04J_kfoe6JgEGqXaTVsb_m4HKJhIOcTm7DRb3cvbbBKCmaKxEjPgte-1BQlkrpjWhejy3_NbW-geqs6OB3jTmSeMD2JLo-IhP7yP3AGgP7w");'></div>
+</div>
+</div>
+<!-- Headline Text -->
+<h1 class="px-4 pt-4 pb-1 text-3xl font-bold leading-tight tracking-tight text-stone-900 dark:text-stone-50">Cosmic Echoes</h1>
+<!-- Title Text -->
+<h2 class="px-4 pb-4 text-lg font-medium leading-tight tracking-tight text-primary dark:text-primary/90">by Alex Rivera</h2>
+<!-- Chips -->
+<div class="flex gap-3 px-4 pt-2 pb-4 overflow-x-auto">
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/20 px-4">
+<p class="text-sm font-medium leading-normal text-primary">Minimalist</p>
+</div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/20 px-4">
+<p class="text-sm font-medium leading-normal text-primary">Sci-Fi</p>
+</div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/20 px-4">
+<p class="text-sm font-medium leading-normal text-primary">2024</p>
+</div>
+</div>
+<!-- Divider -->
+<div class="mx-4 my-4 h-px bg-stone-200 dark:bg-stone-700"></div>
+<!-- Accordion/Collapsible Sections -->
+<div class="flex flex-col gap-2 px-4">
+<!-- Description Section -->
+<details class="group">
+<summary class="flex cursor-pointer list-none items-center justify-between py-2 text-lg font-bold text-stone-900 dark:text-stone-50">
+                    Description
+                    <span class="transition-transform duration-300 group-open:rotate-180">
+<span class="material-symbols-outlined">expand_more</span>
+</span>
+</summary>
+<p class="py-2 text-stone-600 dark:text-stone-400">
+                    "Cosmic Echoes" explores the intersection of minimalist design and the vastness of space. The artwork captures a fleeting moment of interstellar communication, translated through simple geometric forms and a deep, resonant color palette. It's a visual representation of signals traveling across galaxies, carrying messages we may never decipher.
+                </p>
+</details>
+<!-- Details Section -->
+<details class="group">
+<summary class="flex cursor-pointer list-none items-center justify-between py-2 text-lg font-bold text-stone-900 dark:text-stone-50">
+                    Details
+                     <span class="transition-transform duration-300 group-open:rotate-180">
+<span class="material-symbols-outlined">expand_more</span>
+</span>
+</summary>
+<div class="grid grid-cols-2 gap-x-4 gap-y-2 py-2 text-stone-600 dark:text-stone-400">
+<span class="font-semibold text-stone-800 dark:text-stone-200">Year</span><span>2024</span>
+<span class="font-semibold text-stone-800 dark:text-stone-200">Dimensions</span><span>24" x 36"</span>
+<span class="font-semibold text-stone-800 dark:text-stone-200">Medium</span><span>Digital Print</span>
+<span class="font-semibold text-stone-800 dark:text-stone-200">Edition</span><span>1 of 50</span>
+</div>
+</details>
+<!-- Artist Bio Section -->
+<details class="group">
+<summary class="flex cursor-pointer list-none items-center justify-between py-2 text-lg font-bold text-stone-900 dark:text-stone-50">
+                    Artist Bio
+                     <span class="transition-transform duration-300 group-open:rotate-180">
+<span class="material-symbols-outlined">expand_more</span>
+</span>
+</summary>
+<p class="py-2 text-stone-600 dark:text-stone-400">
+                    Alex Rivera is a graphic artist known for blending abstract concepts with striking visual simplicity. With a background in astrophysics and design, Rivera's work often bridges the gap between science and art.
+                    <a class="font-semibold text-primary" href="#">View full profile</a>
+</p>
+</details>
+</div>
+<!-- Floating Action Button -->
+<div class="sticky bottom-0 mt-auto flex justify-end p-6">
+<button class="flex h-14 w-14 items-center justify-center rounded-full bg-primary text-white shadow-lg transition-transform hover:scale-105">
+<span class="material-symbols-outlined text-3xl">favorite</span>
+</button>
+</div>
+</div>
+</body></html>

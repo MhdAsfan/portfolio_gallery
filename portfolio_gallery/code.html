@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Poster Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#135bec",
+            "background-light": "#f6f6f8",
+            "background-dark": "#101622",
+          },
+          fontFamily: {
+            "display": ["Plus Jakarta Sans", "Noto Sans", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-10 flex items-center justify-between bg-background-light/80 p-4 pb-2 backdrop-blur-sm dark:bg-background-dark/80">
+<div class="flex size-12 shrink-0 items-center">
+<span class="material-symbols-outlined text-gray-800 dark:text-white" style="font-size: 24px;">
+          palette
+        </span>
+</div>
+<h1 class="flex-1 text-lg font-bold leading-tight tracking-[-0.015em] text-gray-900 dark:text-white">My Work</h1>
+<div class="flex w-12 items-center justify-end">
+<button class="flex h-12 cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-transparent text-gray-800 dark:text-white">
+<span class="material-symbols-outlined" style="font-size: 24px;">
+            search
+          </span>
+</button>
+</div>
+</header>
+<!-- Main Content: Poster Grid -->
+<main class="flex-grow p-4">
+<div class="grid grid-cols-[repeat(auto-fit,minmax(158px,1fr))] gap-4">
+<!-- Grid Item 1 -->
+<div class="flex flex-col gap-3 rounded-xl bg-cover bg-center p-4 aspect-[3/4]" data-alt="Abstract vibrant shapes and lines for a music festival poster" style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0) 40%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuAFDMh4cJ1crx5GfQbdqM4t6KmaufmtBCJE0Y4TfWlNw2fn2LUi8QRgpWkT95xxitN4Z4Ly364yhguidxL_u1X64iPnydePlIPpn_wURQMDvJ46mSY9ROFRIKLYu1j65AcwBM_Fy4Icv8v2L5-MQQ9Uy2VFctccS2xiSIoCntKQ8UaNr4nJIkM2qKmeuXtAjYISwndPmxV8yxq4Oenc3z6TsBCLrmHWeA9pc8TYrkyXO6JitxHqFnOox1ouzK3AK_ElXSu-E3C47Is");'>
+<div class="mt-auto">
+<p class="text-base font-bold leading-tight text-white w-full line-clamp-2">Cosmic Jazz Fest</p>
+<p class="text-sm font-medium text-white/80">2023</p>
+</div>
+</div>
+<!-- Grid Item 2 -->
+<div class="flex flex-col gap-3 rounded-xl bg-cover bg-center p-4 aspect-[3/4]" data-alt="Synthwave style sunset over a digital grid landscape" style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0) 40%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBNnAoiDXGWD1TMGXcvZklYZZw86Ty_7k8rR0ZzsMc7uMkYf8bHOsnTmxdfILNJJVLhuBiyRgXlJ9DHV22pGIjOoa2Y5PSOG5fC7Q2gvpQmN_kOeL_hPGho_dkaxV8P-1IbQmmDn3ZSlejMxaIsWEyWSdwOgaP2LpoRJNwm98oRXWKlJpEqZleDSQerkEBzFy5Dgf_SkFFhp8T5CXqemM9cvW1_AueNtYZ3YJ7WPjuXLfZVwf_miypFjsWiHqQfjYu1e8sdKP_cDCo");'>
+<div class="mt-auto">
+<p class="text-base font-bold leading-tight text-white w-full line-clamp-2">Synthwave Sunset</p>
+<p class="text-sm font-medium text-white/80">2022</p>
+</div>
+</div>
+<!-- Grid Item 3 -->
+<div class="flex flex-col gap-3 rounded-xl bg-cover bg-center p-4 aspect-[3/4]" data-alt="Black and white photo of a modern building's facade" style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0) 40%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuCKJUnqeod9z5IAduTX7qMXWGwviL_MMy6o8yzXo3EYlU7lX1TQ-WZ_fFFCRqnWR9V8sjFLqS7ayjWKMNpCDl3vszYTTkTwRDelpLrZCwUuU4exWrj-c6PULubgsl7iy4qC-Vw4TaEbrFQZ5VWCfDSZCidj9k0PGr4mJ0OzJVOTPX41AWqBj5Z5UV1m2OD7yYDBYCCjZFfQQCtPbMxFKePv7sziKFkpICDT97ip-D6J8hlF4ad-LRJkoq6TfSKnzTH-mKcQ_1vVOyE");'>
+<div class="mt-auto">
+<p class="text-base font-bold leading-tight text-white w-full line-clamp-2">Modern Architecture Expo</p>
+<p class="text-sm font-medium text-white/80">2024</p>
+</div>
+</div>
+<!-- Grid Item 4 -->
+<div class="flex flex-col gap-3 rounded-xl bg-cover bg-center p-4 aspect-[3/4]" data-alt="Silhouette of a person standing on a mountain peak looking at the stars" style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0) 40%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDLuO0XegMtlAwGlZFGmZjgkFf4OEU0d3f--PNV5b-7C8sjIE79FSc5SJs_Ji6_62LJOQ25hfzPe_8IT88c33Dw01kGXgZEIEFNmBe-YaZBSNb5qUch_I5fX5sFWl26-tPvIFxNZypKT-jAL0xvRZWDwNBlkYXQx4bh8z4L_LjRKEoM06mvEBLr4StbT4DMY8u46FWhwseeMD6VGsAJkiImax2PubW-mvGEgdDsnSPawtmhu5Yhacqbu99O_MKENbY6Iz7VuyguO3o");'>
+<div class="mt-auto">
+<p class="text-base font-bold leading-tight text-white w-full line-clamp-2">The Wanderer's Journey</p>
+<p class="text-sm font-medium text-white/80">2021</p>
+</div>
+</div>
+<!-- Grid Item 5 -->
+<div class="flex flex-col gap-3 rounded-xl bg-cover bg-center p-4 aspect-[3/4]" data-alt="Close up of a vintage arcade game with neon lights" style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0) 40%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBPhywWuadAVvXB0B7is4eK-L61_LjOEUk2onsJ4W-2mguUHm_UitzqW3TPIoo6-eWSOLJGvP9D9m1gyDCF_IUZpv_05YJ59DcGNk9eBJtsVokOSjQuB5WQjHpBqlTx4ks0zXBZJvqIiMvWDRbDab1tc2DAOufV1qX0xiMeGqtxAiALbz7c0uvkHPxTvYmLPngR_JMIhsCO6sVYfVejUvIVTtmnfPxOR3Q8PbaZZFjIBT4xYI5lXdO3-vB60CMYslCQbmHGszb-5_8");'>
+<div class="mt-auto">
+<p class="text-base font-bold leading-tight text-white w-full line-clamp-2">Retro Gaming Convention</p>
+<p class="text-sm font-medium text-white/80">2023</p>
+</div>
+</div>
+<!-- Grid Item 6 -->
+<div class="flex flex-col gap-3 rounded-xl bg-cover bg-center p-4 aspect-[3/4]" data-alt="A deep blue ocean scene with a glowing jellyfish" style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0) 40%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuC2rECXkWNho8DqBRLsCqMsrq7zqOckRJqdLvtXS_NBEg3EPzBQ05ENl9TD5jaiUg9-LtaigtlJO8almw9StmF74gKoClOi_gtvQSZ1_NHH59X1rzZGNxVVTW1Bz9dUfsYLcU7txseLq8j-yIfv8YJu4KxfXmyxk9I_zM-yLCGo08UVPvzkXmYsdj2tUJaABH4yOgx6v9IBZb_VLjWFxjgI8gbqw2teSN9ZZIwSQSyw75y2Ym728cCMYMHaBA8EYIRuNGtE9sGIb-o");'>
+<div class="mt-auto">
+<p class="text-base font-bold leading-tight text-white w-full line-clamp-2">Deep Ocean Documentary</p>
+<p class="text-sm font-medium text-white/80">2022</p>
+</div>
+</div>
+<!-- Grid Item 7 -->
+<div class="flex flex-col gap-3 rounded-xl bg-cover bg-center p-4 aspect-[3/4]" data-alt="Night shot of a bustling city street with light trails from cars" style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0) 40%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuD5zQZ4Uk9802UhWLW2oavDO9k1KOlqPgalIj0g8gcidxh05N3nxJJ3N43AkNpu3ijSo7X0po0MQONbIsR5GAitYeggmhdg2C315d1COBNxuMBlZN321Qkd9rGsaOR-U7Q15YVVGUh_sAKcIkUrFOgjr7hTEYTCv3Ho2Rs5YIc27Y8-Q4-llSQTPGgzNrj6rN_HEFlSMfGGGldX0mWv1DMHax7Ii7-y7zt4bNbDdZtO3WhNK4GfSGWf50F95cIDq3nsudOm8MA583o");'>
+<div class="mt-auto">
+<p class="text-base font-bold leading-tight text-white w-full line-clamp-2">City Lights Tour</p>
+<p class="text-sm font-medium text-white/80">2024</p>
+</div>
+</div>
+<!-- Grid Item 8 -->
+<div class="flex flex-col gap-3 rounded-xl bg-cover bg-center p-4 aspect-[3/4]" data-alt="Abstract colorful paint splatters on a dark background" style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0) 40%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuB_XJezejg8g4e-77iVHiyDDff_F7J7dcuUG1rNe5gRPjnDeCDl9UAIo6657AN27e9i40_eM7ILikbHUVE1KvX5qgKG8-Z5vEaQwkYoSsX77ZcpUO7xuED2kGsEjDtVfFA20YeznhXCrsXJCq5vGenGW9i0MH2r3AhJxglC0aomjxyWfZyp1zSoqwJWrcA9vG7sttd10h1gFH9gFzaN6RAHsse6m-WBMJVXaIDrtCblYXslTyLjHUIbrJTYAZhygsM8L-_hWJS2MLo");'>
+<div class="mt-auto">
+<p class="text-base font-bold leading-tight text-white w-full line-clamp-2">Indie Film Festival</p>
+<p class="text-sm font-medium text-white/80">2023</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Floating Action Button -->
+<div class="fixed bottom-20 right-4 z-10">
+<button class="flex h-14 w-14 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-primary text-white shadow-lg">
+<span class="material-symbols-outlined" style="font-size: 24px;">
+          add
+        </span>
+</button>
+</div>
+<!-- Bottom Navigation Bar -->
+<footer class="sticky bottom-0 z-10 mt-auto flex gap-2 border-t border-gray-200 bg-background-light/80 px-4 pb-3 pt-2 backdrop-blur-sm dark:border-white/10 dark:bg-background-dark/80">
+<a class="flex flex-1 flex-col items-center justify-end gap-1 rounded-full text-primary" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined" style="font-size: 24px; font-variation-settings: 'FILL' 1;">
+            grid_view
+          </span>
+</div>
+<p class="text-xs font-medium leading-normal">Work</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 rounded-full text-gray-500 dark:text-gray-400" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined" style="font-size: 24px;">
+            person
+          </span>
+</div>
+<p class="text-xs font-medium leading-normal">About</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 rounded-full text-gray-500 dark:text-gray-400" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined" style="font-size: 24px;">
+            mail
+          </span>
+</div>
+<p class="text-xs font-medium leading-normal">Contact</p>
+</a>
+</footer>
+</div>
+</body></html>
