@@ -10,15 +10,9 @@ A mobile application for showcasing and managing creative portfolios with an int
 - **Upload New Poster:** Add new artwork easily  
 - **User Profile:** Manage account information and settings
 
-## Project Structure
 
 
 ## Getting Started
-
-### Prerequisites
-
-- [List tools here, e.g., Flutter, React Native, Node.js]
-- [SDKs, emulators, etc., if required]
 
 ### Installation
 
@@ -49,11 +43,6 @@ A mobile application for showcasing and managing creative portfolios with an int
 - Upload new posters
 - Update your profile settings
 
-## Technologies Used
-
-- [Add frameworks/languages here]
-- [Significant libraries]
-- [Database/storage, if any]
 
 ## Contributing
 
